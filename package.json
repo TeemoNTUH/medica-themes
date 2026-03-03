@@ -1,16 +1,16 @@
 {
-  "name": "bootswatch",
-  "description": "Bootswatch is a collection of themes for Bootstrap.",
-  "version": "5.3.8",
-  "author": "Thomas Park",
-  "homepage": "https://bootswatch.com",
+  "name": "medica-themes",
+  "description": "Medica Studio — A healthcare-inspired Bootstrap theme. Based on Bootswatch.",
+  "version": "1.0.0",
+  "author": "Medica Studio",
+  "homepage": "https://TeemoNTUH.github.io/medica-themes",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/thomaspark/bootswatch.git"
+    "url": "git+https://github.com/TeemoNTUH/medica-themes.git"
   },
   "bugs": {
-    "url": "https://github.com/thomaspark/bootswatch/issues"
+    "url": "https://github.com/TeemoNTUH/medica-themes/issues"
   },
   "scripts": {
     "build": "grunt swatch",

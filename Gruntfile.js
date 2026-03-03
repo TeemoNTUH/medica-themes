@@ -6,33 +6,7 @@ const autoprefixer = require('autoprefixer');
 const pkg = require('./package.json');
 
 const SWATCHES = [
-  'brite',
-  'cerulean',
-  'cosmo',
-  'cyborg',
-  'darkly',
-  'flatly',
-  'journal',
-  'litera',
-  'lumen',
-  'lux',
-  'materia',
-  'minty',
-  'morph',
-  'pulse',
-  'quartz',
-  'sandstone',
-  'simplex',
-  'sketchy',
-  'slate',
-  'solar',
-  'spacelab',
-  'superhero',
-  'united',
-  'vapor',
-  'versa',
-  'yeti',
-  'zephyr'
+  'medica'
 ];
 
 const BUILD_DIR = 'build/';
@@ -228,11 +202,12 @@ module.exports = grunt => {
     const cssDestRtlMin = path.join(themeDir, '/bootstrap.rtl.min.css');
 
     const banner = `/*!
- * Bootswatch v${pkg.version} (${pkg.homepage})
+ * Medica Studio v${pkg.version} (${pkg.homepage})
  * Theme: ${theme}
- * Copyright 2012-${new Date().getFullYear()} ${pkg.author}
+ * Based on Bootswatch by Thomas Park
+ * Copyright 2013 Thomas Park | Copyright ${new Date().getFullYear()} ${pkg.author}
  * Licensed under ${pkg.license}
- * Based on Bootstrap
+ * Built on Bootstrap
 */
       `;
 
