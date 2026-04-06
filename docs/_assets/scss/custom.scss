@@ -190,10 +190,11 @@ iframe {
     margin-bottom: 4em;
     border: none;
     background-color: #eaf1f1;
-    overflow: hidden;
+    overflow: visible;
 
     .image {
       position: relative;
+      overflow: hidden;
 
       img {
         width: 100%;
